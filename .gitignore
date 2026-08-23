@@ -1,0 +1,64 @@
+# --- publish-safe block (generated 2026-08-23) ---
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+credentials*
+secrets*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Model weights and datasets (never commit; document how to fetch instead)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.h5
+*.tflite
+*.weights
+*.gz
+*.zip
+*.tar
+*.7z
+checkpoints/
+lightning_logs/
+runs/
+wandb/
+
+# Project-specific
+images*/
+data_keys.gz
+products.jsonl.gz
+dataset.csv
+stats.json
+keys.txt
+
+# virtualenvs, any name
+.venv*/
+venv*/
+env*/
